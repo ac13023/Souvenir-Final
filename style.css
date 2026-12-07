@@ -1,55 +1,25 @@
 
-let form = document.getElementById("memory-form");
-let memoryList = document.getElementById("memory-list");
+const image = document.createElement("img");
+image.src = reader.result;
+image.alt = title;
 
-form.addEventListener("submit", function(event) {
+const info = document.createElement("div");
+info.className = "memory-info";
 
-  // Stop the page from refreshing
-  event.preventDefault();
+const number = document.createElement("p");
+number.className = "number";
+number.textContent = "NEW MEMORY";
 
-  let photo = document.getElementById("photo").files[0];
-  let title = document.getElementById("title").value;
-  let location = document.getElementById("location").value;
-  let story = document.getElementById("story").value;
+const heading = document.createElement("h2");
+heading.textContent = title;
 
-  if (!photo) {
-    alert("Please upload a photo!");
-    return;
-  }
+const place = document.createElement("p");
+place.className = "location";
+place.textContent = location;
 
-  // Read the uploaded picture
-  let reader = new FileReader();
+const description = document.createElement("p");
+description.className = "story";
+description.textContent = story;
 
-  reader.onload = function() {
-
-    // Create a new memory section
-    let memory = document.createElement("article");
-    memory.className = "memory";
-
-    memory.innerHTML = `
-      <img src="${reader.result}" alt="My memory">
-
-      <div class="memory-info">
-        <p class="number">NEW MEMORY</p>
-        <h2>${title}</h2>
-        <p class="location">${location}</p>
-        <p class="story">${story}</p>
-      </div>
-    `;
-
-    // Add it to the collection
-    memoryList.appendChild(memory);
-
-    // Clear the form
-    form.reset();
-
-    // Scroll to the new memory
-    memory.scrollIntoView({
-      behavior: "smooth"
-    });
-  };
-
-  reader.readAsDataURL(photo);
-
-});
-
+info.append(number, heading, place, description);
+memory.append(image, info);
