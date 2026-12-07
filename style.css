@@ -22,3 +22,24 @@ description.textContent = story;
 
 info.append(number, heading, place, description);
 memory.append(image, info);
+
+
+//Delete button
+
+.delete-button {
+  display: block;
+  margin-top: 25px;
+  padding: 9px 16px;
+  background: transparent;
+  color: #968675;
+  border: 1px solid #c9bdad;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-button:hover {
+  background: #756650;
+  color: white;
+}
