@@ -43,8 +43,21 @@ form.addEventListener("submit", function(event) {
     description.className = "story";
     description.textContent = story;
 
-    info.append(number, heading, place, description);
-    memory.append(image, info);
+    
+const deleteButton = document.createElement("button");
+deleteButton.textContent = "Delete Memory";
+deleteButton.className = "delete-button";
+
+deleteButton.addEventListener("click", function() {
+  const confirmDelete = confirm("Are you sure you want to delete this memory?");
+
+  if (confirmDelete) {
+    memory.remove();
+  }
+});
+
+info.append(number, heading, place, description, deleteButton);
+memory.append(image, info);
 
     memoryList.appendChild(memory);
 
