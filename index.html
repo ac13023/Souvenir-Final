@@ -1,1 +1,137 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Souvenir — My Memory Collection</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h2>SOUVENIR.</h2>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#collection">My Collection</a>
+      <a href="#add">Add Memory</a>
+    </nav>
+  </header>
+
+  <section class="intro" id="home">
+    <p class="subtitle">A PERSONAL MEMORY ARCHIVE</p>
+
+    <h1>Every moment has a story.</h1>
+
+    <p>
+      A collection of places I've been,
+      things I've seen, and memories I've kept.
+    </p>
+  </section>
+
+  <section class="collection" id="collection">
+
+    <div class="section-title">
+      <h2>My Collection</h2>
+      <p>Little pieces of my life.</p>
+    </div>
+
+    <div id="memory-list">
+
+      <!-- Memory 1 -->
+      <article class="memory">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900"
+             alt="Colorful Italian coastal village">
+
+        <div class="memory-info">
+          <p class="number">01 / SUMMER 2026</p>
+          <h2>A Summer in Italy</h2>
+          <p class="location">Italy · July 2026</p>
+
+          <p class="story">
+            I still remember the afternoon light,
+            the sound of the ocean, and walking
+            through the little streets. It was a
+            moment I wished could last longer.
+          </p>
+        </div>
+      </article>
+
+      <!-- Memory 2 -->
+      <article class="memory reverse">
+        <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=900"
+             alt="New York city">
+
+        <div class="memory-info">
+          <p class="number">02 / AUTUMN 2026</p>
+          <h2>An Afternoon in New York</h2>
+          <p class="location">New York · October 2026</p>
+
+          <p class="story">
+            Sometimes the most ordinary afternoons
+            become the memories I want to keep.
+            Just walking around and enjoying the city.
+          </p>
+        </div>
+      </article>
+
+      <!-- Memory 3 -->
+      <article class="memory">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
+             alt="Mountain lake">
+
+        <div class="memory-info">
+          <p class="number">03 / WINTER 2026</p>
+          <h2>Somewhere Quiet</h2>
+          <p class="location">Mountains · December 2026</p>
+
+          <p class="story">
+            A quiet place away from everything.
+            Sometimes I just want to remember
+            how peaceful this moment felt.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="add-memory" id="add">
+    <h2>Add a New Memory</h2>
+    <p>Keep another little piece of your life.</p>
+
+    <form id="memory-form">
+
+      <label>Upload a photo</label>
+      <input type="file" id="photo" accept="image/*" required>
+
+      <label>Memory title</label>
+      <input type="text" id="title"
+             placeholder="A day to remember..." required>
+
+      <label>Date and location</label>
+      <input type="text" id="location"
+             placeholder="Paris · July 2026">
+
+      <label>Your story</label>
+      <textarea id="story"
+                placeholder="Write about this memory..."
+                required></textarea>
+
+      <button type="submit">Add to My Collection +</button>
+
+    </form>
+  </section>
+
+  <footer>
+    <p>SOUVENIR. — Collect moments, not things.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
