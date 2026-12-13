@@ -1,6 +1,109 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SOUVENIR.</title><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="logo" href="#home">SOUVENIR.</a><nav><a href="#collection">My Collection</a><a href="#add">+ Add Memory</a></nav></header>
-<section class="intro" id="home"><p class="eyebrow">A PERSONAL MEMORY ARCHIVE</p><h1>Moments worth keeping.</h1><p>A little museum of my life.</p></section>
-<main id="collection"><div class="section-heading"><h2>My Collection</h2><span id="count"></span></div><div class="toolbar"><input id="search" type="search" placeholder="Search memory title..." aria-label="Search title"><label class="filter">Filter by date <input id="filter-date" type="date"></label><button id="clear" type="button">Clear filters</button><button id="layout" type="button">Grid view</button></div><div id="memory-list"></div><p id="empty"></p></main>
-<section id="add" class="add-memory"><p class="eyebrow">THE LITTLE THINGS</p><h2 id="form-heading">Add a New Memory</h2><form id="memory-form"><label for="photo">Photo</label><input id="photo" type="file" accept="image/*" required><label for="title">Memory title</label><input id="title" required><label for="date">Date</label><input id="date" type="date" required><label for="location">Location</label><input id="location"><label for="story">Your story</label><textarea id="story" required></textarea><button id="save" type="submit">Add to My Collection +</button> <button id="cancel" type="button" hidden>Cancel edit</button><p id="status" role="status"></p></form></section><footer>SOUVENIR. · Collect moments, not things.</footer><script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Souvenir - My Memory Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h2>SOUVENIR.</h2>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#collection">My Collection</a>
+      <a href="#add">Add Memory</a>
+    </nav>
+  </header>
+
+  <section class="intro" id="home">
+    <p class="subtitle">A PERSONAL MEMORY ARCHIVE</p>
+
+    <h1>Every moment has a story.</h1>
+
+    <p>
+      A collection of places I've been,
+      things I've seen, and memories I've kept.
+    </p>
+  </section>
+
+  <section class="collection" id="collection">
+
+    <div class="section-title">
+      <h2>My Collection</h2>
+      <p>Little pieces of my life.</p>
+    </div>
+
+    <!-- Search and calendar -->
+
+    <div class="filters">
+
+      <input type="search" id="search"
+             placeholder="Search by title...">
+
+      <input type="date" id="calendar">
+
+      <button id="clear-filter">Clear</button>
+
+    </div>
+
+    <p id="empty-message">
+      Your collection is waiting for its first memory.
+    </p>
+
+    <!-- Memories appear here -->
+
+    <div id="memory-list"></div>
+
+  </section>
+
+  <section class="add-memory" id="add">
+
+    <h2 id="form-heading">Add a New Memory</h2>
+    <p>Keep another little piece of your life.</p>
+
+    <form id="memory-form">
+
+      <label>Upload a photo</label>
+      <input type="file" id="photo" accept="image/*">
+
+      <label>Memory title</label>
+      <input type="text" id="title"
+             placeholder="A day to remember..." required>
+
+      <label>Date</label>
+      <input type="date" id="date" required>
+
+      <label>Location</label>
+      <input type="text" id="location"
+             placeholder="New York">
+
+      <label>Your story</label>
+      <textarea id="story"
+                placeholder="Write about this memory..."
+                required></textarea>
+
+      <button type="submit" id="submit-button">
+        Add to My Collection +
+      </button>
+
+      <button type="button" id="cancel-edit" hidden>
+        Cancel
+      </button>
+
+    </form>
+
+  </section>
+
+  <footer>
+    <p>SOUVENIR. | Collect moments, not things.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
