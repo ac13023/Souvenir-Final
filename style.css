@@ -311,3 +311,27 @@ footer {
     width: 100%;
   }
 }
+
+/* Westie character */
+
+#westie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px auto 0;
+}
+
+#westie canvas {
+  max-width: 100%;
+  height: auto !important;
+  image-rendering: pixelated;
+}
+
+.westie-caption {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 13px;
+  color: #968675;
+  margin-top: 0;
+}
